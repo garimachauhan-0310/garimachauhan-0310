@@ -37,21 +37,6 @@ A decision-support platform designed to help first-time and underserved investor
 
 ---
 
-## 📈 Contribution Graph
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=garimachauhan-0310&theme=tokyo-night&hide_border=true)
-
----
-
-## 🧩 Competitive Programming Profiles
-
-- 💻 **LeetCode:** https://leetcode.com/garimachauhan_0310  
-- 🏅 **HackerRank:** https://www.hackerrank.com/garimachauhan031  
-- 🧠 **CodeChef:** https://www.codechef.com/users/garima0310
-- ⚡ **GeeksforGeeks:** https://www.geeksforgeeks.org/profile/garimachauhcj1i
-
----
-
 ## 📫 Let’s Connect
 - 📧 Email: **garimachauhan03102006@gmail.com**  
 - 💼 LinkedIn: https://www.linkedin.com/in/garima-chauhan-69634b281  
